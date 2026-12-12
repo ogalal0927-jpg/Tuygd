@@ -1,0 +1,19 @@
+[project]
+name = "reducer"
+version = "1.0.0"
+description = "APK Size Reducer"
+requires-python = ">=3.10"
+dependencies = [
+  "flet",
+]
+
+[tool.flet]
+org = "com.example.reducer"
+product = "reducer"
+
+[tool.flet.android]
+permissions = [
+  "android.permission.READ_EXTERNAL_STORAGE",
+  "android.permission.WRITE_EXTERNAL_STORAGE",
+  "android.permission.MANAGE_EXTERNAL_STORAGE",
+]
